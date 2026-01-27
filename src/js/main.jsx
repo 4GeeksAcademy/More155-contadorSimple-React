@@ -9,7 +9,7 @@ import "bootstrap"
 import '../styles/index.css'
 
 // components
-import SecondsCounter from './components/SecondsCounter';
+import Countdown from './components/Countdown';
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 
@@ -18,7 +18,7 @@ setInterval(() => {
   seconds++;
   root.render(
     <React.StrictMode>
-      <SecondsCounter seconds={seconds} />
+      <Countdown seconds={seconds} />
     </React.StrictMode>
   );
 }, 1000);
